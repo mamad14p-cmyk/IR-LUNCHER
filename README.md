@@ -15,3 +15,14 @@ Download the release ZIP, extract it, and run IR-LUNCH-Setup.exe.
 
 ## License
 See the included license and third-party notices.
+
+## Screenshots
+
+### Main Launcher
+![IR LUNCH Launcher](assets/launcher.png)
+
+### Settings
+![IR LUNCH Settings](assets/settings.png)
+
+### Installation
+![IR LUNCH Installation](assets/installation.png)
