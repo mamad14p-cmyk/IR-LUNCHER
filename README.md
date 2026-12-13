@@ -1,5 +1,9 @@
 # IR LUNCH
 
+<div align="center">
+  <img src="assets/ir-lunch-banner.png" width="100%" alt="IR LUNCH Banner">
+</div>
+
 A Windows launcher for GTA VI.
 
 ## Installation
